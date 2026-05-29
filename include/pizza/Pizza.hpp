@@ -2,7 +2,7 @@
 ** EPITECH PROJECT, 2026
 ** G-CCP-400-PAR-4-1-theplazza-17
 ** File description:
-** Pizza.hpp
+** Pizza
 */
 
 #ifndef PIZZA_HPP
@@ -42,6 +42,7 @@ enum class Ingredient {
 
 class PizzaOrder {
 public:
+    PizzaOrder() = default;
     PizzaOrder(PizzaType type, PizzaSize size, int id);
 
     [[nodiscard]] PizzaType type() const noexcept;
