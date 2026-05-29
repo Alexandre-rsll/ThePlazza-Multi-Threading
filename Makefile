@@ -7,11 +7,17 @@
 
 NAME    = plazza
 CXX     = g++
-CXXFLAGS = -std=c++20 -Wall -Wextra -Iinclude
+CXXFLAGS = -std=c++20 -Wall -Wextra -iquote include
 LDFLAGS  = -lpthread
 
 SRCS =	src/main.cpp \
+		src/core/Process.cpp \
+		src/core/ThreadPool.cpp \
+		src/ipc/Message.cpp \
+		src/ipc/Channel.cpp \
 		src/pizza/Pizza.cpp \
+		src/kitchen/Ingredients.cpp \
+		src/kitchen/Kitchen.cpp \
 		src/reception/Parser.cpp \
 		src/reception/Reception.cpp
 
